@@ -1,0 +1,244 @@
+/* ЗАГАЛЬНІ СТИЛІ ДЛЯ ВСІХ ЗАВДАНЬ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 40px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+/* ЗАВДАННЯ 1: КЛАСИ ДЛЯ ЗАГОЛОВКІВ H2 */
+
+/* Клас 1: Великий червоний заголовок */
+h2.red-large {
+  color: #dc143c;
+  font-size: 32px;
+  text-align: center;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-bottom: 3px solid #dc143c;
+  padding-bottom: 10px;
+}
+
+/* Клас 2: Синій курсивний заголовок */
+h2.blue-italic {
+  color: #1e90ff;
+  font-size: 24px;
+  font-style: italic;
+  text-align: left;
+  background-color: #e6f2ff;
+  padding: 15px;
+  border-left: 5px solid #1e90ff;
+}
+
+/* Клас 3: Зелений заголовок з тінню */
+h2.green-shadow {
+  color: #228b22;
+  font-size: 28px;
+  text-align: right;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  font-family: Georgia, serif;
+  margin: 30px 0;
+}
+
+/* ЗАВДАННЯ 2: УНІВЕРСАЛЬНІ КЛАСИ */
+
+/* Клас для назви розділу */
+.section-title {
+  color: #2c3e50;
+  font-size: 28px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border-bottom: 3px solid #3498db;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+/* Клас для основного тексту */
+.main-text {
+  color: #34495e;
+  font-size: 16px;
+  line-height: 1.8;
+  text-align: justify;
+  margin-bottom: 15px;
+}
+
+/* Клас для виносок */
+.footnote {
+  color: #7f8c8d;
+  font-size: 12px;
+  font-style: italic;
+  border-left: 3px solid #95a5a6;
+  padding-left: 15px;
+  margin: 20px 0;
+  background-color: #ecf0f1;
+  padding: 10px 10px 10px 15px;
+  border-radius: 5px;
+}
+
+/* Клас для виділення важливої інформації */
+.highlight {
+  background-color: #fff3cd;
+  padding: 15px;
+  border-left: 5px solid #ffc107;
+  margin: 20px 0;
+  border-radius: 5px;
+}
+
+/* Клас для цитат */
+.quote {
+  font-style: italic;
+  color: #555;
+  font-size: 18px;
+  border-left: 4px solid #e74c3c;
+  padding-left: 20px;
+  margin: 25px 0;
+  line-height: 1.6;
+}
+
+/* Клас для списків з особливим оформленням */
+.custom-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.custom-list li {
+  padding: 10px;
+  margin-bottom: 8px;
+  background-color: #f8f9fa;
+  border-left: 4px solid #28a745;
+  border-radius: 3px;
+}
+
+/* Клас для посилань */
+.styled-link {
+  color: #3498db;
+  text-decoration: none;
+  font-weight: bold;
+  border-bottom: 2px solid transparent;
+  transition: border-bottom 0.3s;
+}
+
+.styled-link:hover {
+  border-bottom: 2px solid #3498db;
+}
+
+/* ЗАВДАННЯ 3: КЛАСИ MENU ТА SMALL */
+
+.menu {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.menu li {
+  margin: 0;
+}
+
+.menu a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 18px 25px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.menu a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+.menu a:active {
+  transform: translateY(0);
+}
+
+/* Клас small для невеликих інформаційних повідомлень */
+.small {
+  font-size: 11px;
+  color: #666;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+/* ДОПОМІЖНІ КЛАСИ ТА КОНТЕЙНЕРИ */
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.content {
+  padding: 40px;
+}
+
+h1 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+h2 {
+  color: #555;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+h3 {
+  color: #666;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+p {
+  color: #444;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.info-box {
+  background-color: #f8f9fa;
+  border-left: 4px solid #667eea;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 5px;
+}
+
+.author-info {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #ddd;
+}
+
+/* Футер */
+footer {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  margin-top: 40px;
+  border-radius: 10px;
+}
